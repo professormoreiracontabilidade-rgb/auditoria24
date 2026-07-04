@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Questão 24 - NBC TSC 4400 | Professor Moreira</title>
+<style>
+:root{--azul:#062a63;--azul2:#0b4ea2;--verde:#14b86a;--amarelo:#ffd84d;--vermelho:#e63946;--bg:#eef5ff;--card:#fff;--texto:#102033}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--texto);overflow:hidden}
+.app{width:100vw;height:100vh;max-width:480px;margin:0 auto;background:linear-gradient(180deg,#eaf3ff,#fff);position:relative;overflow:hidden}
+.screen{position:absolute;inset:0;padding:18px;display:none;overflow-y:auto}.screen.active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:.25;transform:translateX(12px)}to{opacity:1;transform:translateX(0)}}
+.header{background:linear-gradient(135deg,var(--azul),var(--azul2));color:white;border-radius:22px;padding:18px 14px;text-align:center;box-shadow:0 8px 22px rgba(6,42,99,.25)}
+.curso{font-size:15px;font-weight:800;letter-spacing:.8px}.prof{font-size:24px;font-weight:900;margin-top:4px}
+.badge{display:inline-block;background:var(--amarelo);color:#222;border-radius:999px;padding:8px 14px;font-weight:900;margin:12px 0 4px}
+.card{background:var(--card);border-radius:22px;padding:18px;margin-top:16px;box-shadow:0 8px 22px rgba(0,0,0,.12)}
+h1{font-size:24px;margin:8px 0 10px;color:var(--azul)}h2{font-size:22px;margin:8px 0 12px;color:var(--azul)}
+p,li{font-size:18px;line-height:1.45}.questao{font-size:18px;line-height:1.42}
+.alternativas p{margin:10px 0;padding:10px;border-radius:12px;background:#f3f7ff}
+.ok{background:#e8fff3;border-left:6px solid var(--verde);padding:12px;border-radius:12px;margin:12px 0}
+.err{background:#fff0f0;border-left:6px solid var(--vermelho);padding:12px;border-radius:12px;margin:12px 0}
+.alert{background:#fff8df;border-left:6px solid #f5b400;padding:12px;border-radius:12px;margin:12px 0}
+input{width:100%;font-size:19px;padding:14px;border:2px solid #bfd3ef;border-radius:14px;margin:8px 0 12px}
+button{border:0;border-radius:16px;padding:14px 16px;font-size:17px;font-weight:900;cursor:pointer;background:var(--verde);color:white;box-shadow:0 6px 16px rgba(20,184,106,.3)}
+.nav{position:absolute;left:0;right:0;bottom:0;background:white;padding:10px 12px;display:flex;gap:8px;box-shadow:0 -6px 18px rgba(0,0,0,.08)}
+.nav button{flex:1;font-size:15px;padding:13px 8px}.back{background:#60708a}.reset{background:#e63946}
+.contentPad{padding-bottom:86px}.progress{height:8px;background:#dce8f9;border-radius:99px;overflow:hidden;margin:12px 0}
+.bar{height:100%;width:0;background:linear-gradient(90deg,var(--verde),#54d98f);transition:.25s}.resultado{font-size:26px;text-align:center;font-weight:900;color:var(--verde)}
+table{width:100%;border-collapse:collapse;font-size:17px;margin-top:10px}td,th{border:1px solid #ccd8ea;padding:10px;text-align:left}th{background:#e9f2ff}.small{font-size:14px;opacity:.85}
+</style>
+</head>
+<body>
+<div class="app">
+<section class="screen active" id="login">
+<div class="header"><div class="curso">CURSO DE CONTABILIDADE</div><div class="prof">PROFESSOR MOREIRA</div><div class="badge">TREINAMENTO PESADO</div><h1 style="color:white;margin-bottom:0">AUDITORIA</h1><p style="margin:8px 0 0;font-size:17px">NBC TSC 4400 – Procedimentos Previamente Acordados</p></div>
+<div class="card"><h2>Identificação do aluno</h2><p>Preencha seus dados para iniciar o treinamento.</p><label><b>Nome</b></label><input id="nome" placeholder="Digite seu nome"><label><b>WhatsApp</b></label><input id="whats" placeholder="Digite seu WhatsApp"><button style="width:100%;margin-top:8px" onclick="entrar()">ENTRAR NO TREINAMENTO</button><p class="small">Professor Moreira • WhatsApp 61 985323574</p></div>
+</section>
+
+<section class="screen" id="s1"><div class="contentPad">
+<div class="header"><div class="curso">QUESTÃO 24</div><div class="prof">NBC TSC 4400</div></div><div class="progress"><div class="bar" id="bar1"></div></div>
+<div class="card questao"><h2>Enunciado</h2>
+<p>Em relação à execução e ao relatório em trabalhos de procedimentos previamente acordados (PPA), normatizado pela NBC TSC 4400, avalie as afirmativas a seguir.</p>
+<p><b>I.</b> Se, durante o trabalho, houver alteração nos procedimentos previamente acordados, o auditor pode executar os procedimentos alterados sem atualizar os termos do trabalho, desde que descreva a alteração no relatório.</p>
+<p><b>II.</b> Quando o auditor fizer referência, no relatório, ao trabalho realizado por especialista do auditor, essa referência não deve sugerir que a responsabilidade do auditor foi reduzida em razão do envolvimento do especialista.</p>
+<p><b>III.</b> Se o auditor incluir, no relatório, um resumo das constatações, deve assegurar que esse resumo seja objetivo e não enganoso e incluir declaração de que a leitura do resumo não substitui a leitura do relatório completo.</p>
+<p>De acordo com a NBC TSC 4400, está correto o que se afirma em:</p>
+<div class="alternativas">
+<p><b>(A)</b> I, apenas.</p>
+<p><b>(B)</b> II, apenas.</p>
+<p><b>(C)</b> I e III, apenas.</p>
+<p><b>(D)</b> II e III, apenas.</p>
+<p><b>(E)</b> I, II e III.</p>
+</div></div></div></section>
+
+<section class="screen" id="s2"><div class="contentPad">
+<div class="header"><div class="curso">RESOLUÇÃO DETALHADA</div><div class="prof">Professor Moreira</div></div><div class="progress"><div class="bar" id="bar2"></div></div>
+<div class="card"><h2>Ideia central</h2><p>A NBC TSC 4400 trata dos trabalhos de procedimentos previamente acordados.</p><p>Nesse tipo de trabalho, o auditor executa procedimentos que foram previamente combinados com as partes apropriadas e relata as constatações encontradas.</p><div class="alert"><p><b>Ponto-chave:</b> no PPA, os procedimentos acordados são o centro do trabalho. Se mudarem, os termos precisam ser atualizados.</p></div></div>
+<div class="card"><h2>Características importantes</h2><ul><li>não há emissão de opinião de auditoria;</li><li>o relatório apresenta constatações objetivas;</li><li>o auditor continua responsável pelo relatório, mesmo usando especialista;</li><li>o resumo, se existir, não substitui o relatório completo.</li></ul></div>
+</div></section>
+
+<section class="screen" id="s3"><div class="contentPad">
+<div class="header"><div class="curso">ANÁLISE DAS AFIRMATIVAS</div><div class="prof">Questão 24</div></div><div class="progress"><div class="bar" id="bar3"></div></div>
+<div class="card">
+<div class="err"><b>I – Falsa.</b><br>Se os procedimentos previamente acordados forem alterados, o auditor não deve simplesmente executar os novos procedimentos sem atualizar os termos do trabalho.</div>
+<div class="ok"><b>II – Verdadeira.</b><br>A referência ao trabalho de especialista não pode sugerir redução da responsabilidade do auditor.</div>
+<div class="ok"><b>III – Verdadeira.</b><br>O resumo das constatações deve ser objetivo, não enganoso e deve trazer declaração de que sua leitura não substitui o relatório completo.</div>
+</div></div></section>
+
+<section class="screen" id="s4"><div class="contentPad">
+<div class="header"><div class="curso">MACETE PROFESSOR MOREIRA</div><div class="prof">P.P.A.</div></div><div class="progress"><div class="bar" id="bar4"></div></div>
+<div class="card">
+<h2>PPA = Procedimento Pactuado Antes</h2>
+<ul><li><b>P</b> → Procedimento combinado previamente.</li><li><b>P</b> → Pactuado nos termos do trabalho.</li><li><b>A</b> → Alterou? Atualiza os termos.</li></ul>
+<div class="ok"><p><b>Regra de ouro:</b> mudou o procedimento, atualize os termos; especialista ajuda, mas o auditor continua responsável; resumo não substitui relatório completo.</p></div>
+</div></div></section>
+
+<section class="screen" id="s5"><div class="contentPad">
+<div class="header"><div class="curso">GABARITO</div><div class="prof">Questão 24</div></div><div class="progress"><div class="bar" id="bar5"></div></div>
+<div class="card">
+<div class="resultado">✅ Alternativa D</div><h2>Resumo Final</h2>
+<table><tr><th>Item</th><th>Situação</th></tr><tr><td>I</td><td>❌ Falso</td></tr><tr><td>II</td><td>✅ Verdadeiro</td></tr><tr><td>III</td><td>✅ Verdadeiro</td></tr></table>
+<p><b>Conclusão:</b> está correto o que se afirma em <b>II e III, apenas</b>.</p>
+</div></div></section>
+
+<div class="nav" id="nav" style="display:none"><button class="back" onclick="voltar()">◀ Anterior</button><button onclick="proximo()">Próximo ▶</button><button class="reset" onclick="reiniciar()">Reiniciar</button></div>
+</div>
+<script>
+let tela=Number(localStorage.getItem('pm_q24_tela')||0);const total=5;
+function show(n){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));if(n===0){document.getElementById('login').classList.add('active');document.getElementById('nav').style.display='none'}else{document.getElementById('s'+n).classList.add('active');document.getElementById('nav').style.display='flex'}tela=n;localStorage.setItem('pm_q24_tela',n);for(let i=1;i<=total;i++){let b=document.getElementById('bar'+i);if(b)b.style.width=(n/total*100)+'%'}}
+function entrar(){const nome=document.getElementById('nome').value.trim();const whats=document.getElementById('whats').value.trim();if(!nome||!whats){alert('Preencha Nome e WhatsApp para iniciar.');return}localStorage.setItem('pm_nome',nome);localStorage.setItem('pm_whats',whats);show(1)}
+function proximo(){if(tela<total)show(tela+1)}function voltar(){if(tela>1)show(tela-1);else show(0)}function reiniciar(){localStorage.removeItem('pm_q24_tela');show(0)}
+if(localStorage.getItem('pm_nome')){document.getElementById('nome').value=localStorage.getItem('pm_nome')||'';document.getElementById('whats').value=localStorage.getItem('pm_whats')||''}
+show(tela);
+</script>
+</body></html>
